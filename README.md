@@ -149,7 +149,7 @@ The dashboard includes:
 - Churn by contract type
 - Churn by monthly charge band
 
-![Customer Cohort & Churn Analytics Dashboard](assets/customer-churn-dashboard.png)
+![Customer Cohort & Churn Analytics Dashboard](customer-churn-dashboard.png)
 
 ---
 
@@ -177,5 +177,7 @@ These findings should be treated as exploratory patterns rather than proof of ca
 Customer_Cohort_Churn_Analytics/
 │
 ├── Customer_Cohort_Churn_Analytics.ipynb
+├── customer-churn-dashboard.png
+├── Customer_Cohort_Churn_Analytics.pbix
 ├── README.md
 └── ...
